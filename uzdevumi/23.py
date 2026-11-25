@@ -7,3 +7,8 @@ somas_ietilpiba = int(input("Cik mantu ietilpst somā? "))
 pilnas = mantas // somas_ietilpiba
 pari = mantas % somas_ietilpiba
 print(f"Vajag {pilnas} somas un {pari} mantas paliks pāri.")
+videji = mantas / somas_ietilpiba
+print(f"Vidēji {videji:.1f} somas")
+speletaja_vards = "Anna"
+hp_punkti = 100
+uzbrukuma_jauda = 25
